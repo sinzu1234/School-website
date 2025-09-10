@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vobiscum Nursery & Primary School</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background-color: #f0f8ff;
+            color: #333;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header img {
+            max-width: 100px;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            display: block;
+        }
+
+        nav ul li a:hover {
+            background-color: #4CAF50;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+
+        .about, .admissions, .academics, .staff, .contact {
+            margin-bottom: 40px;
+        }
+
+        .gallery img {
+            width: 300px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .contact form input,
+        .contact form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .contact form button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .contact form button:hover {
+            background-color: #45a049;
+        }
+
+        @media(max-width: 768px){
+            nav ul {
+                flex-direction: column;
+            }
+
+            .gallery img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="img/vobiscum.png" alt="School Logo">
+        <h1>Vobiscum Nursery & Primary School</h1>
+        <p>Nurturing Young Minds for a Bright Future</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#staff">Staff</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Vobiscum Nursery & Primary School is dedicated to providing a nurturing and educational environment for young learners. Our mission is to develop confident, curious, and creative children.</p>
+        <p>Founded in [2004], we pride ourselves on a strong academic curriculum and a variety of extracurricular activities to support holistic development.</p>
+    </section>
+
+    <section id="admissions" class="admissions">
+        <h2>Admissions</h2>
+        <p>We welcome children from ages 2 to 12 years. Admissions are open throughout the year.</p>
+        <p>Requirements:</p>
+        <ul>
+            <li>Birth certificate</li>
+            <li>Passport-sized photograph</li>
+            <li>Completed application form</li>
+        </ul>
+        <p>School fees: [Insert fees]</p>
+    </section>
+
+    <section id="academics" class="academics">
+        <h2>Academics</h2>
+        <p>Our curriculum includes:</p>
+        <ul>
+            <li>English Language</li>
+            <li>Mathematics</li>
+            <li>Science</li>
+            <li>ICT</li>
+            <li>Art and Craft</li>
+            <li>Music and Physical Education</li>
+        </ul>
+        <p>We also provide special programs in STEM and Language Development.</p>
+    </section>
+
+    <section id="staff" class="staff">
+        <h2>Our Staff</h2>
+        <p>Meet our dedicated teachers and staff who ensure your child receives the best care and education.</p>
+        <ul>
+            <li>Mrs. Agina Amaka – Proprietress</li>
+            <li>Mrs. Lucky – Nursery Teacher</li>
+            <li>Mrs. Ofordile – Primary Teacher</li>
+        </ul>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Gallery</h2>
+        <img src="school1.jpg" alt="Classroom">
+        <img src="school2.jpg" alt="Playground">
+        <img src="school3.jpg" alt="School Event">
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Address: No 42 Olasanoye Street, Satellite Town, Lagos</p>
+        <p>Email: info@vobiscum.com | Phone: +234 801 234 5678</p>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Vobiscum Nursery & Primary School. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
